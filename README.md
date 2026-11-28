@@ -11,13 +11,14 @@ I enjoy turning raw data into clear findings, from cleaning and SQL/Python analy
 
 ## Featured Projects
 
-### 📊 [Hotel Booking Cancellation Analysis](https://github.com/<username>/hotel-booking-cancellation)
+### 📊 [Hotel Booking Cancellation Analysis]([https://github.com/<username>/hotel-booking-cancellation](https://github.com/tanyapornsenanorit-code/hotel-booking-cancellation-analysis.git)
 Analysis of 119K hotel bookings to find what drives cancellations.
 - Reported every finding on both full and de-duplicated data, and removed target-leaking columns
 - Cancellation rate rises from ~10% (booked within a week) to 39–57% (booked 180+ days ahead)
 - Random Forest classifier: 84.6% accuracy vs 72.5% baseline, 62.6% recall (5-fold CV)
 - **Tools:** Python (pandas, scikit-learn), interactive HTML/JS dashboard
 - 🔗 [Live dashboard](https://<username>.github.io/hotel-booking-cancellation/)
+
 
 ### 🗄️ [Costume Rental Web Application](https://github.com/<username>/Principle-project)
 Group project for Principles of Software Design and DBMS. My part: database design and deployment.
