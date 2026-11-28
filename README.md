@@ -17,7 +17,7 @@ Analysis of 119K hotel bookings to find what drives cancellations.
 - Cancellation rate rises from ~10% (booked within a week) to 39–57% (booked 180+ days ahead)
 - Random Forest classifier: 84.6% accuracy vs 72.5% baseline, 62.6% recall (5-fold CV)
 - **Tools:** Python (pandas, scikit-learn), interactive HTML/JS dashboard
-- 🔗 [Live dashboard] https://<username>.github.io/hotel-booking-cancellation/](https://tanyapornsenanorit-code.github.io/hotel-booking-cancellation-analysis/dashboard.html
+- 🔗 [Live dashboard] https://tanyapornsenanorit-code.github.io/hotel-booking-cancellation-analysis/dashboard.html
 
 ### 🗄️ [Costume Rental Web Application](https://github.com/<username>/Principle-project)
 Group project for Principles of Software Design and DBMS. My part: database design and deployment.
